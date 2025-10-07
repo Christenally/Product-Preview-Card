@@ -1,0 +1,186 @@
+/* FONT IMPORT */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Utilities */
+:root {
+  --Green500: hsl(158, 36%, 37%);
+  --Green700: hsl(158, 42%, 18%);
+  --Black: hsl(212, 21%, 14%);
+  --Grey: hsl(228, 12%, 48%);
+  --Cream: hsl(30, 38%, 92%);
+  --White: hsl(0, 0%, 100%);
+  /* Montserrat Weights 500,700 */
+  /* Fraunces Weights 700 */
+  /* 14px Font size = 0.875 */
+  --font-size14px: 0.975rem;
+  --font-weight-bold: 700;
+  --font-weight-normal: 500;
+}
+/* Media Queries */
+@media (max-width: 932px) {
+  body {
+    margin: 2rem;
+  }
+
+  .product-container {
+    flex-direction: column;
+    min-height: 70%;
+    flex-basis: 60%;
+  }
+
+  .flex-item picture {
+    flex-basis: 10%;
+  }
+
+  .product-container:nth-child(1) .flex-item {
+    gap: 1.5rem;
+  }
+
+  .product-container .product-content .product-category:first-child {
+    font-size: 1rem;
+  }
+
+  .product-container .product-content .product-name h1 {
+    font-size: 2.1rem;
+  }
+
+  .product-container .product-content .product-info p {
+    font-size: 1rem;
+  }
+
+  .product-container .product-content .product-pricing .sale-price:first-child {
+    font-size: 2rem;
+  }
+}
+/* Main----------------------------------- */
+
+body {
+  font-family: "Montserrat";
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: var(--Cream);
+}
+
+.product-container {
+  display: flex;
+  max-width: 900px;
+  height: 670px;
+  background-color: var(--White);
+
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.flex-item {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 50%;
+}
+
+.product-container picture,
+.product-container picture img {
+  padding: 0;
+  height: 100%;
+}
+
+.product-container .product-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  gap: 1.99rem;
+  padding: 3rem;
+
+  font-size: 1.4rem;
+}
+
+.product-container .product-content .product-category {
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 8px;
+  color: var(--Grey);
+}
+
+.product-container .product-content .product-name {
+  font-family: "Fraunces";
+  font-weight: 900;
+  font-size: 2.6rem;
+  line-height: 1;
+  color: var(--Black);
+}
+
+.product-container .product-content .product-info {
+  font-size: 1.3rem;
+  font-weight: 500;
+  line-height: 1.75;
+  color: var(--Grey);
+}
+
+.product-container .product-content .product-pricing {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.product-container .product-content .product-pricing .sale-price {
+  font-family: "Fraunces";
+  font-weight: 700;
+  font-size: 2.99999rem;
+  color: var(--Green500);
+}
+.product-container .product-content .product-pricing .original-price {
+  font-size: 1.3rem;
+  color: var(--Grey);
+}
+
+.product-container button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  height: 70px;
+  border: none;
+  border-radius: 8px;
+  font-size: inherit;
+  background-color: var(--Green500);
+  color: var(--White);
+  font-weight: 500;
+  font-family: "Montserrat";
+  gap: 1rem;
+}
+
+.product-container button:hover {
+  background-color: var(--Green700);
+  cursor: pointer;
+}
+
+.product-container button::before {
+  content: "";
+  background-image: url(/images/icon-cart.svg);
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: block;
+  color: white;
+  height: 25px;
+  width: 30px;
+}
